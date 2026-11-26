@@ -213,9 +213,7 @@ class AboutSafeSiteScreen extends ConsumerWidget {
                       child: GestureDetector(
                         behavior: HitTestBehavior.opaque,
                         onTap: () {
-                          ref
-                              .read(modelManagerProvider.notifier)
-                              .selectModel(variant);
+                          ref.read(modelManagerProvider.notifier).selectModel(variant);
                         },
                         child: Row(
                           children: [
